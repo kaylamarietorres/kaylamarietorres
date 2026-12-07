@@ -6,7 +6,7 @@ I research how people read and understand code with a focus on neurodiversity, v
 ### Currently
 
 - Graduate Research Assistant at [iSQARE Lab](https://www.isqare.org/) with Dr. Anthony Peruma & Dr. Katy Tarrit
-- Lead Software Engineer at [Alu](https://alu.institute/) — building an AI tutoring platform with RAG and MCP integrations
+- Software Engineer at [Alu](https://alu.institute/) — building an AI tutoring platform with RAG and MCP integrations
 - Teaching Assistant for ICS 314 (Software Engineering I) and ICS 211 (Intro to CS II)
 
 ### Research
